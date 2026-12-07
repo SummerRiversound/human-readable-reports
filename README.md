@@ -60,17 +60,10 @@ Full rules, checklist, and the "when NOT to use it" boundary are in [`SKILL.md`]
 /plugin install human-readable-reports@human-readable-reports
 ```
 
-**Or clone it** into your skills directory (any Claude agent):
-
-```bash
-# personal (all projects)
-git clone https://github.com/SummerRiversound/human-readable-reports \
-  ~/.claude/skills/human-readable-reports
-
-# or project-shared
-git clone https://github.com/SummerRiversound/human-readable-reports \
-  .claude/skills/human-readable-reports
-```
+**Or add it to your skills directory** (any Claude agent): put this repository's
+`SKILL.md` in a folder named `human-readable-reports` under `~/.claude/skills/`
+for all your projects, or under `.claude/skills/` in one project to share it
+with your team.
 
 The agent loads it automatically when you ask for a report or analysis doc.
 
