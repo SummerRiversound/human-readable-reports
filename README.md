@@ -47,25 +47,6 @@ Full rules, checklist, and the "when NOT to use it" boundary are in [`SKILL.md`]
 
 > This README follows its own rules. That's the demo.
 
-## Install
-
-**Claude Code** — install it as a plugin, so `/plugin update` keeps it current:
-
-```
-/plugin marketplace add https://github.com/SummerRiversound/human-readable-reports.git
-/plugin install human-readable-reports@human-readable-reports
-```
-
-**Or add it to your skills directory** (any Claude agent): put this repository's
-`SKILL.md` in a folder named `human-readable-reports` under `~/.claude/skills/`
-for all your projects, or under `.claude/skills/` in one project to share it
-with your team.
-
-The agent loads it automatically when you ask for a report or analysis doc.
-
-**Cursor / other agents** — paste the rules from `SKILL.md` into your system
-prompt or rules file. They're framework- and language-agnostic.
-
 ## When NOT to use it
 
 Writing a **spec or plan an agent executes step-by-step**? Then precision beats
