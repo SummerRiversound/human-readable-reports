@@ -80,18 +80,11 @@ own look.
 - Where the cart reads back empty: `src/cart/store.ts:41`, `getItems()` returns
   `[]` after `cartStore.add()` was interrupted.
 - Failure message: `expected [] to have length 2`.
-- Reproduction loop (50 repeats, four workers):
-
-  ```bash
-  for i in $(seq 50); do
-    npx vitest run tests/cart.test.ts tests/session.test.ts \
-      --poolOptions.threads.maxThreads=4
-  done
-  ```
-
-- One worker: the same loop with `maxThreads=1`.
-- Own database per worker: `db: Number(process.env.VITEST_POOL_ID)` in the
-  test Redis client options.
+- Reproduction: the cart and session tests run 50 times in a row with four
+  workers.
+- One worker: the same 50 runs with `maxThreads` set to 1.
+- Own database per worker: the test Redis client picks its database number
+  from the worker's pool id.
 - Prefix-only clean-up: `SCAN` for the test's prefix, then `DEL`, in place of
   `FLUSHDB`.
 - Retry stopgap: `retry: 2` in the Vitest config.
