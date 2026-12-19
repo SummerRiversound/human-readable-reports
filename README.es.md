@@ -63,7 +63,7 @@ fallos que aquí no se cubren.
 
 ## Apoyo
 
-Si esta skill te ahorra tiempo, puedes [invitarme a un café](https://ko-fi.com/riversound): ayuda a que el proyecto siga avanzando. ¡Gracias!
+Si esta skill te ahorra tiempo, puedes invitarme a un café: ayuda a que el proyecto siga avanzando. ¡Gracias!
 
 ## Licencia
 

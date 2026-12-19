@@ -63,7 +63,7 @@ des modes d'échec non couverts ici.
 
 ## Soutien
 
-Si ce skill vous fait gagner du temps, vous pouvez [m'offrir un café](https://ko-fi.com/riversound) : cela aide le projet à avancer. Merci !
+Si ce skill vous fait gagner du temps, vous pouvez m'offrir un café : cela aide le projet à avancer. Merci !
 
 ## Licence
 
