@@ -63,7 +63,7 @@ Fehlermuster erwischen, die hier noch fehlen.
 
 ## Unterstützung
 
-Wenn dir dieser Skill Zeit spart, kannst du mir [einen Kaffee spendieren](https://ko-fi.com/riversound) — das hilft, das Projekt am Laufen zu halten. Danke!
+Wenn dir dieser Skill Zeit spart, kannst du mir einen Kaffee spendieren — das hilft, das Projekt am Laufen zu halten. Danke!
 
 ## Lizenz
 

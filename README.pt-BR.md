@@ -63,7 +63,7 @@ falhas que não estão cobertas aqui.
 
 ## Apoio
 
-Se esta skill economiza seu tempo, você pode [me pagar um café](https://ko-fi.com/riversound): isso ajuda o projeto a seguir em frente. Obrigado!
+Se esta skill economiza seu tempo, você pode me pagar um café: isso ajuda o projeto a seguir em frente. Obrigado!
 
 ## Licença
 

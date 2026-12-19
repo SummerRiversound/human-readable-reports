@@ -1,7 +1,7 @@
 {
   "name": "human-readable-reports",
   "displayName": "Human-Readable Reports",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Make AI-written analysis and report docs easy for humans to read and share (fights AI verbosity and slop).",
   "author": {
     "name": "SummerRiversound",
