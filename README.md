@@ -64,6 +64,8 @@ catch failure modes not covered here.
 
 If this skill saves you time, you can [buy me a coffee](https://ko-fi.com/riversound) — it helps keep the project moving. Thank you!
 
+<a href="https://ko-fi.com/riversound"><img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Support me on Ko-fi" height="36"></a>
+
 ## License
 
 MIT — see [`LICENSE`](./LICENSE).
